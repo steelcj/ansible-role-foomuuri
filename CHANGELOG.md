@@ -1,8 +1,20 @@
 # Changelog
 
-## Unreleased
+All notable changes to this repository are recorded here, in the format of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The repository follows [Semantic Versioning](https://semver.org/).
 
-Documentation only, no change to the role's behaviour.
+Write entries in the Unreleased section below as work happens. `scripts/cut-release.py` turns that section into a dated version section when a release is cut.
+
+## [Unreleased]
+
+### Moved language root to `lang` parent dir
+
+* Moved language root `en/docs` to `lang/en/docs`
+
+### Standardised cut and release
+
+Added uc-repo files and scripts to enable consistent scripted cut and release
+
+### Documentation only, no change to the role's behaviour.
 
 - Added `en/docs/known-issues/cloud-init-ordering-cycle.md`: on Debian hosts with cloud-init, Foomuuri's units and cloud-init's network stage form a systemd ordering cycle, so the host never leaves `starting` after a reboot, and systemd may drop Foomuuri's units to break it. Covers how to confirm it, the cause, where it happens, the workarounds and the questions for upstream.
 - README: added a Known issues section linking it.
