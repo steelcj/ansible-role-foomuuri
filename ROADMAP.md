@@ -4,7 +4,7 @@
 
 ### Raise the cloud-init ordering cycle with Foomuuri
 
-On Debian hosts with cloud-init, Foomuuri's units and cloud-init's network stage form a systemd ordering cycle, described in [Foomuuri and cloud-init Form a systemd Ordering Cycle](en/docs/known-issues/cloud-init-ordering-cycle.md). Report it to [Foomuuri](https://github.com/FoobarOy/foomuuri/issues) with the chain of units, ask whether `foomuuri.service` and `foomuuri-boot.service` can run with `DefaultDependencies=no`, and record the outcome in the known-issues document.
+On Debian hosts with cloud-init, Foomuuri's units and cloud-init's network stage form a systemd ordering cycle, described in [Foomuuri and cloud-init Form a systemd Ordering Cycle](lang/en/docs/known-issues/cloud-init-ordering-cycle.md). Report it to [Foomuuri](https://github.com/FoobarOy/foomuuri/issues) with the chain of units, ask whether `foomuuri.service` and `foomuuri-boot.service` can run with `DefaultDependencies=no`, and record the outcome in the known-issues document.
 
 ### Handle hosts with cloud-init
 

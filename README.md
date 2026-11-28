@@ -243,7 +243,7 @@ molecule test
 
 The verify step checks that the fragment holds the calculated rules, that the public zone matches the installed Foomuuri version, that `foomuuri check` passes, that `foomuuri.service` is active and enabled and `nftables.service` masked, that Foomuuri's table is the only nftables table, and that the SSH port is in the loaded ruleset.
 
-The full procedure, from setting up a virtual environment to finding the cause of a failure, is in the [Molecule testing guide](en/docs/guides/manual-testing/molecule-incus-testing-v0.1.0.md).
+The full procedure, from setting up a virtual environment to finding the cause of a failure, is in the [Molecule testing guide](lang/en/docs/guides/manual-testing/molecule-incus-testing-v0.1.0.md).
 
 | Date | Version | Platform | Result |
 | :-- | :-- | :-- | :-- |
@@ -263,7 +263,7 @@ Other distributions that package Foomuuri, such as Ubuntu and Fedora, and the RH
 
 | Issue | Affects |
 | :-- | :-- |
-| [Foomuuri and cloud-init form a systemd ordering cycle](en/docs/known-issues/cloud-init-ordering-cycle.md): the host never leaves `starting` after a reboot, and systemd may drop Foomuuri's units to break the cycle | Debian hosts with cloud-init, such as most VPS images |
+| [Foomuuri and cloud-init form a systemd ordering cycle](lang/en/docs/known-issues/cloud-init-ordering-cycle.md): the host never leaves `starting` after a reboot, and systemd may drop Foomuuri's units to break the cycle | Debian hosts with cloud-init, such as most VPS images |
 
 ## [Roadmap](#roadmap)
 
