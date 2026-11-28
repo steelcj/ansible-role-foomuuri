@@ -6,6 +6,8 @@ Write entries in the Unreleased section below as work happens. `scripts/cut-rele
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-28
+
 ### Moved language root to `lang` parent dir
 
 * Moved language root `en/docs` to `lang/en/docs`
